@@ -1,0 +1,711 @@
+[
+  {
+    "destination": "Paris",
+    "duration_days": 7,
+    "total_budget": "100000 INR",
+    "budget_breakdown": [
+      {
+        "category": "Stay",
+        "amount": "40000 INR"
+      },
+      {
+        "category": "Food",
+        "amount": "25000 INR"
+      },
+      {
+        "category": "Transport",
+        "amount": "15000 INR"
+      },
+      {
+        "category": "Activities",
+        "amount": "20000 INR"
+      }
+    ],
+    "must_visit_places": [
+      "Louvre Museum",
+      "Eiffel Tower",
+      "Montmartre",
+      "Palace of Versailles",
+      "Musée d'Orsay",
+      "Latin Quarter",
+      "Sainte-Chapelle"
+    ],
+    "day_by_day": [
+      {
+        "day": 1,
+        "theme": "Classic Paris and Seine River",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Île de la Cité & Notre-Dame",
+            "description": "Walk around the historic heart of Paris and view the majestic Notre-Dame Cathedral.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Sainte-Chapelle",
+            "description": "Marvel at the stunning stained glass windows of this royal chapel.",
+            "estimated_cost": "1200 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Seine River Cruise",
+            "description": "Enjoy a scenic boat tour to see the illuminated monuments of Paris.",
+            "estimated_cost": "1500 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Café de Flore",
+          "Le Procope"
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Art and Culture",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Louvre Museum",
+            "description": "Explore the world's largest art museum and see the Mona Lisa.",
+            "estimated_cost": "1800 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Tuileries Garden",
+            "description": "Stroll through the classic French formal garden near the museum.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Champs-Élysées & Arc de Triomphe",
+            "description": "Walk down the famous avenue and climb the arch for city views.",
+            "estimated_cost": "1300 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Bouillon Chartier",
+          "Le Fumoir"
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Impressionist Masterpieces and Latin Quarter",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Musée d'Orsay",
+            "description": "Discover the finest collection of Impressionist and Post-Impressionist masterpieces.",
+            "estimated_cost": "1500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Latin Quarter",
+            "description": "Wander through the lively student neighborhood filled with bookstores and bistros.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Pantheon",
+            "description": "Visit the mausoleum containing the remains of distinguished French citizens.",
+            "estimated_cost": "1100 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "La Maison Rose",
+          "Le Pot de Terre"
+        ]
+      },
+      {
+        "day": 4,
+        "theme": "The Iron Lady and Luxury Shopping",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Eiffel Tower",
+            "description": "Ascend the iconic Eiffel Tower for panoramic views of the city.",
+            "estimated_cost": "2500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Trocadéro Gardens",
+            "description": "Take classic photos of the Eiffel Tower from across the river.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Galeries Lafayette",
+            "description": "Admire the stunning architecture and rooftop view of this historic department store.",
+            "estimated_cost": "0 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Les Ombres",
+          "Café Constant"
+        ]
+      },
+      {
+        "day": 5,
+        "theme": "Bohemian Montmartre",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Sacré-Cœur Basilica",
+            "description": "Visit the white-domed basilica overlooking the city from its highest point.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Place du Tertre",
+            "description": "Watch local artists paint and sketch in this vibrant historic square.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Moulin Rouge Area",
+            "description": "Stroll around the iconic red windmill and soak in the nightlife atmosphere.",
+            "estimated_cost": "0 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Le Consulat",
+          "Pink Mamma"
+        ]
+      },
+      {
+        "day": 6,
+        "theme": "Royal Splendor at Versailles",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Palace of Versailles",
+            "description": "Explore the opulent royal chateau and the famous Hall of Mirrors.",
+            "estimated_cost": "2000 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Gardens of Versailles",
+            "description": "Walk through the meticulously manicured gardens, fountains, and groves.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Return to Paris & Le Marais",
+            "description": "Explore the trendy historic district of Le Marais.",
+            "estimated_cost": "0 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "L'As du Fallafel",
+          "Breizh Café"
+        ]
+      },
+      {
+        "day": 7,
+        "theme": "Parks, Pastries, and Farewell",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Luxembourg Gardens",
+            "description": "Relax in Paris's most beloved park and watch the model sailboats on the grand basin.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Rue Mouffetard",
+            "description": "Shop for local cheeses, wines, and pastries in one of Paris's oldest market streets.",
+            "estimated_cost": "1500 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Montparnasse Tower",
+            "description": "Get one last panoramic view of the sparkling Eiffel Tower at night from the rooftop.",
+            "estimated_cost": "1800 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "La Closerie des Lilas",
+          "Le Dome"
+        ]
+      }
+    ],
+    "travel_tips": [
+      "Purchase a Navigo weekly pass or individual metro tickets for easy public transit.",
+      "Book major attractions like the Louvre and Eiffel Tower well in advance online.",
+      "Learn basic French phrases like 'Bonjour' and 'Merci' to show respect to locals.",
+      "Beware of pickpockets in crowded tourist areas like the Metro and around major monuments.",
+      "Enjoy bakeries for affordable and delicious breakfast options instead of hotel buffets."
+    ]
+  },
+  {
+    "destination": "Munnar",
+    "duration_days": 7,
+    "total_budget": "90000 INR",
+    "budget_breakdown": [
+      {
+        "category": "Stay",
+        "amount": "42000 INR"
+      },
+      {
+        "category": "Food",
+        "amount": "18000 INR"
+      },
+      {
+        "category": "Transport",
+        "amount": "15000 INR"
+      },
+      {
+        "category": "Activities",
+        "amount": "15000 INR"
+      }
+    ],
+    "must_visit_places": [
+      "Eravikulam National Park",
+      "Mattupetty Dam",
+      "Tea Museum",
+      "Anamudi Peak",
+      "Top Station",
+      "Marayoor Sandalwood Forests"
+    ],
+    "day_by_day": [
+      {
+        "day": 1,
+        "theme": "Arrival and Tea Heritage",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Kanan Devan Hills Tea Museum",
+            "description": "Learn about the history of tea processing in Munnar and watch a live demonstration.",
+            "estimated_cost": "250 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Munnar Town Market",
+            "description": "Stroll through the local spice markets and sample fresh local street snacks.",
+            "estimated_cost": "500 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Hydel Park",
+            "description": "Relax amidst lush greenery and beautiful flower gardens.",
+            "estimated_cost": "100 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Saravana Bhavan",
+          "Rapsy Restaurant"
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Wildlife and High Altitudes",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Eravikulam National Park",
+            "description": "Spot the endangered Nilgiri Tahr and enjoy panoramic mountain views.",
+            "estimated_cost": "500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Anamudi Peak foothills",
+            "description": "Take a scenic walk around the base of South India's highest peak.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "KDHP Tea Gardens",
+            "description": "Guided sunset walk through the rolling green tea estates.",
+            "estimated_cost": "1000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "SN Restaurant",
+          "Hotel Gurubhavan"
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Lake, Dam, and Traditional Arts",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Mattupetty Dam",
+            "description": "Enjoy boating on the reservoir surrounded by hills and tea plantations.",
+            "estimated_cost": "700 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Echo Point",
+            "description": "Experience the natural phenomenon where your voice echoes across the water.",
+            "estimated_cost": "50 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Punnamada Cultural Centre",
+            "description": "Watch a traditional Kathakali dance performance and Kalaripayattu martial arts show.",
+            "estimated_cost": "800 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Silverspoon Restaurant",
+          "Saravana Bhavan"
+        ]
+      },
+      {
+        "day": 4,
+        "theme": "Panoramas and Spices",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Top Station",
+            "description": "Visit the highest point in Munnar for breathtaking views of the Western Ghats.",
+            "estimated_cost": "200 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Punchiri Spice Garden",
+            "description": "Take a guided tour to learn about cardamom, pepper, vanilla, and medicinal herbs.",
+            "estimated_cost": "400 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar View Point",
+            "description": "Catch the golden hour light reflecting off the mist-covered valleys.",
+            "estimated_cost": "0 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Devi Bhavan",
+          "Rapsy Restaurant"
+        ]
+      },
+      {
+        "day": 5,
+        "theme": "Waterfalls and Valley Exploration",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Attukad Waterfalls",
+            "description": "Witness the cascading waterfalls nestled amidst jungle and tea hills.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Pothamedu View Point",
+            "description": "Enjoy views of rolling hills covered in tea, coffee, and cardamom plantations.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar Local Handicrafts Market",
+            "description": "Shop for handmade chocolates, aromatic oils, and authentic Kerala spices.",
+            "estimated_cost": "2000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Copper Castle Restaurant",
+          "Royal Retreat"
+        ]
+      },
+      {
+        "day": 6,
+        "theme": "Historical Prehistory and Forests",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Marayoor Sandalwood Forests",
+            "description": "Explore the only natural sandalwood forest in Kerala.",
+            "estimated_cost": "300 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Muniyara Dolmens",
+            "description": "Discover ancient megalithic burial tombs dating back to the Stone Age.",
+            "estimated_cost": "150 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Chinnar Wildlife Sanctuary outskirts",
+            "description": "Enjoy a peaceful evening observing nature and local flora.",
+            "estimated_cost": "500 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Saravana Bhavan",
+          "Hotel Gurubhavan"
+        ]
+      },
+      {
+        "day": 7,
+        "theme": "Relaxation and Departure",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Traditional Ayurvedic Spa",
+            "description": "Indulge in a rejuvenating Ayurvedic herbal massage to relax before traveling back.",
+            "estimated_cost": "2500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Lockhart Gap",
+            "description": "Take one last scenic stop for photos and a cup of fresh mountain tea.",
+            "estimated_cost": "100 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar Bus Stand Area",
+            "description": "Pick up final souvenirs and prepare for departure.",
+            "estimated_cost": "1000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "SN Restaurant",
+          "Rapsy Restaurant"
+        ]
+      }
+    ],
+    "travel_tips": [
+      "Book tickets for Eravikulam National Park in advance online to avoid long queues.",
+      "Carry light woolens or a jacket as evenings can get quite chilly.",
+      "Hire a local cab for the entire week for a hassle-free and comfortable travel experience.",
+      "Try local Kerala delicacies like Appam with vegetable stew and fresh Puttu with Kadala curry.",
+      "Respect local customs and dress modestly when visiting cultural and religious sites."
+    ]
+  },
+  {
+    "destination": "Munnar",
+    "duration_days": 7,
+    "total_budget": "90000 INR",
+    "budget_breakdown": [
+      {
+        "category": "Stay",
+        "amount": "42000 INR"
+      },
+      {
+        "category": "Food",
+        "amount": "18000 INR"
+      },
+      {
+        "category": "Transport",
+        "amount": "15000 INR"
+      },
+      {
+        "category": "Activities",
+        "amount": "15000 INR"
+      }
+    ],
+    "must_visit_places": [
+      "Eravikulam National Park",
+      "Mattupetty Dam",
+      "Tea Museum",
+      "Anamudi Peak",
+      "Top Station",
+      "Marayoor Sandalwood Forests"
+    ],
+    "day_by_day": [
+      {
+        "day": 1,
+        "theme": "Arrival and Tea Heritage",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Kanan Devan Hills Tea Museum",
+            "description": "Learn about the history of tea processing in Munnar and watch a live demonstration.",
+            "estimated_cost": "250 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Munnar Town Market",
+            "description": "Stroll through the local spice markets and sample fresh local street snacks.",
+            "estimated_cost": "500 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Hydel Park",
+            "description": "Relax amidst lush greenery and beautiful flower gardens.",
+            "estimated_cost": "100 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Saravana Bhavan",
+          "Rapsy Restaurant"
+        ]
+      },
+      {
+        "day": 2,
+        "theme": "Wildlife and High Altitudes",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Eravikulam National Park",
+            "description": "Spot the endangered Nilgiri Tahr and enjoy panoramic mountain views.",
+            "estimated_cost": "500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Anamudi Peak foothills",
+            "description": "Take a scenic walk around the base of South India's highest peak.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "KDHP Tea Gardens",
+            "description": "Guided sunset walk through the rolling green tea estates.",
+            "estimated_cost": "1000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "SN Restaurant",
+          "Hotel Gurubhavan"
+        ]
+      },
+      {
+        "day": 3,
+        "theme": "Lake, Dam, and Traditional Arts",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Mattupetty Dam",
+            "description": "Enjoy boating on the reservoir surrounded by hills and tea plantations.",
+            "estimated_cost": "700 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Echo Point",
+            "description": "Experience the natural phenomenon where your voice echoes across the water.",
+            "estimated_cost": "50 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Punnamada Cultural Centre",
+            "description": "Watch a traditional Kathakali dance performance and Kalaripayattu martial arts show.",
+            "estimated_cost": "800 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Silverspoon Restaurant",
+          "Saravana Bhavan"
+        ]
+      },
+      {
+        "day": 4,
+        "theme": "Panoramas and Spices",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Top Station",
+            "description": "Visit the highest point in Munnar for breathtaking views of the Western Ghats.",
+            "estimated_cost": "200 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Punchiri Spice Garden",
+            "description": "Take a guided tour to learn about cardamom, pepper, vanilla, and medicinal herbs.",
+            "estimated_cost": "400 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar View Point",
+            "description": "Catch the golden hour light reflecting off the mist-covered valleys.",
+            "estimated_cost": "0 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Devi Bhavan",
+          "Rapsy Restaurant"
+        ]
+      },
+      {
+        "day": 5,
+        "theme": "Waterfalls and Valley Exploration",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Attukad Waterfalls",
+            "description": "Witness the cascading waterfalls nestled amidst jungle and tea hills.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Pothamedu View Point",
+            "description": "Enjoy views of rolling hills covered in tea, coffee, and cardamom plantations.",
+            "estimated_cost": "0 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar Local Handicrafts Market",
+            "description": "Shop for handmade chocolates, aromatic oils, and authentic Kerala spices.",
+            "estimated_cost": "2000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Copper Castle Restaurant",
+          "Royal Retreat"
+        ]
+      },
+      {
+        "day": 6,
+        "theme": "Historical Prehistory and Forests",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Marayoor Sandalwood Forests",
+            "description": "Explore the only natural sandalwood forest in Kerala.",
+            "estimated_cost": "300 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Muniyara Dolmens",
+            "description": "Discover ancient megalithic burial tombs dating back to the Stone Age.",
+            "estimated_cost": "150 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Chinnar Wildlife Sanctuary outskirts",
+            "description": "Enjoy a peaceful evening observing nature and local flora.",
+            "estimated_cost": "500 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "Saravana Bhavan",
+          "Hotel Gurubhavan"
+        ]
+      },
+      {
+        "day": 7,
+        "theme": "Relaxation and Departure",
+        "activities": [
+          {
+            "time_of_day": "Morning",
+            "place_name": "Traditional Ayurvedic Spa",
+            "description": "Indulge in a rejuvenating Ayurvedic herbal massage to relax before traveling back.",
+            "estimated_cost": "2500 INR"
+          },
+          {
+            "time_of_day": "Afternoon",
+            "place_name": "Lockhart Gap",
+            "description": "Take one last scenic stop for photos and a cup of fresh mountain tea.",
+            "estimated_cost": "100 INR"
+          },
+          {
+            "time_of_day": "Evening",
+            "place_name": "Munnar Bus Stand Area",
+            "description": "Pick up final souvenirs and prepare for departure.",
+            "estimated_cost": "1000 INR"
+          }
+        ],
+        "recommended_restaurants": [
+          "SN Restaurant",
+          "Rapsy Restaurant"
+        ]
+      }
+    ],
+    "travel_tips": [
+      "Book tickets for Eravikulam National Park in advance online to avoid long queues.",
+      "Carry light woolens or a jacket as evenings can get quite chilly.",
+      "Hire a local cab for the entire week for a hassle-free and comfortable travel experience.",
+      "Try local Kerala delicacies like Appam with vegetable stew and fresh Puttu with Kadala curry.",
+      "Respect local customs and dress modestly when visiting cultural and religious sites."
+    ]
+  }
+]
